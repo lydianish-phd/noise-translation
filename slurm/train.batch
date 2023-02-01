@@ -21,4 +21,4 @@ source $HOME/.bashrc
 source $HOME/.bash_profile
 source activate pt_env
 
-bash $SCRIPTS/fairseq/src/train.sh
+bash $HOME/fairseq/src/train.sh

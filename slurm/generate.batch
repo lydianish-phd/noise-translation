@@ -21,4 +21,4 @@ source activate pt_env
 
 OUTPUT_DIR=$TMP/$SLURM_JOB_ID
 mkdir $OUTPUT_DIR
-bash $SCRIPTS/fairseq/src/generate.sh -o $OUTPUT_DIR
+bash $HOME/fairseq/src/generate.sh -o $OUTPUT_DIR
